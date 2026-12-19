@@ -1,0 +1,2 @@
+﻿Place .ogg, .wav or .mp3 files here. Press F6, click Rescan, then select a track and click Preview. A built-in chime is used if no audio is available.
+将 .ogg、.wav 或 .mp3 音频放在这里。按 F6，点击「重新扫描」，选择文件并试听。没有可用音频时会播放内置提示音。
